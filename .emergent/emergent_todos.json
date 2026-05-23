@@ -1,0 +1,38 @@
+[
+  {
+    "content": "Phase 1: Get Claude Sonnet 4.5 integration playbook via integration_playbook_expert_v2",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Create POC test_core.py covering all 7 generation workflows",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Run POC and fix until all 7 workflow tests pass",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Get design guidelines from design_agent (bold marketing-agency aesthetic)",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 2: Build backend (models, LLM service, prompts, API routes for brand profiles, generators, library, stats, performance)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Build frontend (Dashboard, Generators, Library, Brand Profiles, Performance Review) with bold marketing-agency UI",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: End-to-end testing via testing_agent_v3 covering all user stories",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Fix all bugs reported by testing agent (high → low priority)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Finish & summarize",
+    "status": "pending"
+  }
+]
