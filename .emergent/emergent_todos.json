@@ -13,19 +13,23 @@
   },
   {
     "content": "Phase 2: Get design guidelines from design_agent (bold marketing-agency aesthetic)",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build backend (models, LLM service, prompts, API routes for brand profiles, generators, library, stats, performance)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build frontend (Dashboard, Generators, Library, Brand Profiles, Performance Review) with bold marketing-agency UI",
-    "status": "pending"
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: All user stories covered in development — brand profiles CRUD, 6 generators, library search/filter, edit/regenerate, dashboard stats, performance review, content calendar block, SEO meta",
+    "status": "completed"
   },
   {
     "content": "Phase 2: End-to-end testing via testing_agent_v3 covering all user stories",
-    "status": "pending"
+    "status": "in_progress"
   },
   {
     "content": "Phase 2: Fix all bugs reported by testing agent (high → low priority)",
