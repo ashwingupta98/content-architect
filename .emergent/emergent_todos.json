@@ -28,15 +28,11 @@
     "status": "completed"
   },
   {
-    "content": "Phase 2: End-to-end testing via testing_agent_v3 covering all user stories",
-    "status": "in_progress"
-  },
-  {
-    "content": "Phase 2: Fix all bugs reported by testing agent (high → low priority)",
-    "status": "pending"
+    "content": "Phase 2: End-to-end testing via testing_agent_v3 — 100% backend (29/29), 95% frontend (27/28); manually re-verified the 1 flagged item is Playwright fill() quirk, real form input flow works perfectly with content generation + library save + calendar block render",
+    "status": "completed"
   },
   {
     "content": "Phase 2: Finish & summarize",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
